@@ -17,9 +17,9 @@ Les voies sont des subdivisions de la chaussée délimitées par un marquage qui
 Les pistes cyclables sont des pistes qui sont destinées aux cyclistes, séparées de la chaussée par leur construction et signalées comme telles (art. 33, al. 1, OSR).
 Les bandes cyclables sont des voies destinées aux cyclistes qui, normalement, sont délimitées par des lignes jaunes discontinues ou, exceptionnellement, continues (art. 74, al. 5, OSR).
 Les intersections sont des croisées, des bifurcations ou des débouchés de chaussées. Ne sont pas des intersections, les endroits où débouchent sur la chaussée des pistes cyclables, des chemins ruraux ou des sorties de garages, de places de stationnement, de fabriques, de cours, etc.
-Le trafic est dit"réglé"* lorsque l'arrêt et le passage des véhicules sont ordonnés par la police ou une signalisation lumineuse.
+Le trafic est dit"réglé"lorsque l'arrêt et le passage des véhicules sont ordonnés par la police ou une signalisation lumineuse.
 Les engins assimilés à des véhicules sont les patins à roulettes, les rollers, les trottinettes ou les moyens de locomotion analogues équipés de roues ou de roulettes et mus par la seule force musculaire des utilisateurs. Les vélos d'enfants sont considérés comme des engins assimilés à des véhicules.
-* Voir par ex. les art. 6 al. 1 et 2, et 47 al. 2.
+Voir par ex. les art. 6 al. 1 et 2, et 47 al. 2.
 ## Art. 1a Numéros utilisés pour la désignation de signaux et de marques
 Les numéros placés entre parenthèses après la désignation de signaux et de marques se rapportent aux figures représentées à l'annexe 2 OSR.
 ## Partie 1 Règles de circulation
@@ -226,14 +226,14 @@ Si, sur une route à plusieurs voies dans un sens de circulation, l'une des voie
 ## Art. 9 Croisement
 (art. 34, al. 4, et 35, al. 1, LCR)
 Le conducteur accordera la priorité à la circulation venant en sens inverse si un obstacle qui rendrait le croisement difficile se trouve sur la moitié de la chaussée qu'il emprunte.
-Lorsqu'une route étroite ne permet pas de croiser, les trains routiers ont la priorité sur les autres véhicules, les véhicules automobiles lourds sur les véhicules automobiles légers et les autocars sur les camions. En cas de rencontre de véhicules de même catégorie, celui qui se trouve le plus proche d'une place d'évitement devra reculer.* Le croisement sur les routes à forte déclivité et les routes de montagne est régi par l'art. 38, al. 1, première phrase.
-* …
+Lorsqu'une route étroite ne permet pas de croiser, les trains routiers ont la priorité sur les autres véhicules, les véhicules automobiles lourds sur les véhicules automobiles légers et les autocars sur les camions. En cas de rencontre de véhicules de même catégorie, celui qui se trouve le plus proche d'une place d'évitement devra reculer. Le croisement sur les routes à forte déclivité et les routes de montagne est régi par l'art. 38, al. 1, première phrase.
+…
 ## Art. 10 Dépassement en général
 (art. 34, al. 3 et 4, et 35 LCR)
-Le conducteur qui veut dépasser, se déplacera prudemment sur la gauche* sans gêner les véhicules qui suivent. Il ne dépassera pas lorsque, devant le véhicule qui le précède, se trouve un obstacle tel qu'un chantier, un véhicule en ordre de présélection ou des piétons traversant la chaussée.
+Le conducteur qui veut dépasser, se déplacera prudemment sur la gauche sans gêner les véhicules qui suivent. Il ne dépassera pas lorsque, devant le véhicule qui le précède, se trouve un obstacle tel qu'un chantier, un véhicule en ordre de présélection ou des piétons traversant la chaussée.
 Après le dépassement, le conducteur reviendra sur sa droite dès qu'il peut le faire sans danger pour celui qu'il vient de dépasser. …
 À l'extérieur des localités, les conducteurs de voitures automobiles lourdes faciliteront le dépassement aux conducteurs des véhicules plus rapides en tenant l'extrême droite, en maintenant entre eux une distance de 100 m au moins et, au besoin, en s'arrêtant à des places d'évitement. Cette règle s'applique aussi aux autres véhicules à moteur qui circulent lentement.
-* Pour les signes, voir l'art. 28.
+Pour les signes, voir l'art. 28.
 ## Art. 11 Dépassement dans des cas particuliers
 (art. 35, al. 4, LCR)
 Sur les routes dont les deux sens de circulation ne sont pas séparés, le conducteur ne doit pas emprunter, pour dépasser, la voie extérieure de gauche d'une chaussée à trois voies ou les deux voies de gauche d'une chaussée à quatre voies.
@@ -293,7 +293,7 @@ c.
 sur les routes étroites à faible trafic;
 d.
 sur les routes à sens unique.
-L'arrêt volontaire est interdit*:
+L'arrêt volontaire est interdit:
 a.
 aux endroits dépourvus de visibilité, notamment dans les tournants et au sommet des côtes ainsi qu'à leurs abords;
 b.
@@ -310,13 +310,13 @@ g.
 devant un signal que le véhicule pourrait masquer.
 À moins de 10 m des panneaux indiquant un arrêt des transports publics ainsi que devant des locaux et magasins du service du feu, l'arrêt n'est autorisé que pour permettre à des passagers de monter dans le véhicule ou d'en descendre; les transports publics et les services du feu ne doivent pas être gênés.
 À côté d'un véhicule parqué le long du bord de la chaussée, l'arrêt pour charger ou décharger des marchandises n'est autorisé que si la circulation n'en est pas entravée. Sur demande, le conducteur devra immédiatement rendre possible le départ du véhicule parqué.
-* En ce qui concerne l'arrêt près des voies de tramway ou de chemin de fer routier, voir également l'art. 25 al. 5 et, en ce qui concerne l'arrêt dans les tunnels, voir l'art. 39 al. 3.
+En ce qui concerne l'arrêt près des voies de tramway ou de chemin de fer routier, voir également l'art. 25 al. 5 et, en ce qui concerne l'arrêt dans les tunnels, voir l'art. 39 al. 3.
 ## Art. 19 Parcage en général
 (art. 37, al. 2, LCR)
 Le parcage du véhicule est un stationnement qui ne sert pas uniquement à laisser monter ou descendre des passagers ou à charger ou décharger des marchandises.
 Il est interdit de parquer:
 a.
-partout où l'arrêt n'est pas permis*;
+partout où l'arrêt n'est pas permis;
 b.
 sur les routes principales à l'extérieur des localités;
 c.
@@ -331,7 +331,7 @@ g.
 devant l'accès à des bâtiments ou des terrains d'autrui.
 Sur les chaussées étroites, les véhicules ne seront parqués des deux côtés que si la circulation d'autres véhicules n'en est pas entravée.
 Les véhicules seront parqués de manière à occuper le moins de place possible. Ils doivent toutefois être placés de façon à ne pas entraver le départ des autres véhicules.
-* Voir l'art. 18.
+Voir l'art. 18.
 ## Art. 20 Parcage dans des cas particuliers
 (art. 37, al. 2, LCR)
 Les véhicules dépourvus des plaques de contrôle prescrites ne doivent pas stationner sur les places de parc ou voies publiques; sont exceptées les places de parc accessibles au public qui appartiennent à des particuliers lorsque ceux-ci autorisent le stationnement. L'autorité compétente peut accorder des exceptions dans des cas spéciaux.
@@ -496,10 +496,10 @@ Il est permis de contourner par la droite ou par la gauche les îlots et les obs
 Sur une chaussée à sens unique, le conducteur ne fera pas marche arrière sauf en parquant son véhicule, en y attelant une remorque, etc.
 ## Art. 38 Routes à forte déclivité et routes de montagne
 (art. 45 LCR)
-Lorsque, sur une route à forte déclivité ou sur une route de montagne, des véhicules de même catégorie*3*3 ne peuvent pas se croiser, c'est le véhicule descendant qui doit reculer, sauf si l'autre véhicule se trouve près d'une place d'évitement. Le croisement de véhicules de catégories différentes est régi par l'art. 9, al. 2, première phrase.
+Lorsque, sur une route à forte déclivité ou sur une route de montagne, des véhicules de même catégorie33 ne peuvent pas se croiser, c'est le véhicule descendant qui doit reculer, sauf si l'autre véhicule se trouve près d'une place d'évitement. Le croisement de véhicules de catégories différentes est régi par l'art. 9, al. 2, première phrase.
 …
 Lorsqu'il est difficile de croiser ou de dépasser sur les routes postales de montagne, il faut suivre les instructions et les signes donnés par les conducteurs des véhicules publics en trafic de ligne.
-* …
+…
 ## Art. 39 Tunnels
 (art. 57, al. 1, LCR)
 Dans les tunnels, il est interdit de faire marche arrière ou demi-tour.
@@ -539,7 +539,7 @@ d'observer la signalisation applicable aux voitures d'habitation, notamment le s
 Il convient, dans tous les cas, d'observer les limitations de poids signalisées (art. 20 OSR).
 ## Art. 42 Motocycles, cyclomoteurs et cycles; généralités
 (art. 19, al. 1, 46, al. 4, et 47, al. 2, LCR)
-Les motocyclistes et les cyclistes doivent s'installer sur la place qui leur est destinée. Les enfants n'utiliseront un cycle que s'ils peuvent actionner les pédales.*
+Les motocyclistes et les cyclistes doivent s'installer sur la place qui leur est destinée. Les enfants n'utiliseront un cycle que s'ils peuvent actionner les pédales.
 Les motocyclistes et les cyclistes ne transporteront aucun objet pouvant les empêcher de faire des signes de la main ou susceptible de mettre en danger les autres usagers de la route. Les objets transportés ne dépasseront pas une largeur de 1 m.
 Les cyclistes peuvent devancer une file de véhicules automobiles par la droite lorsqu'ils disposent d'un espace libre suffisant; il leur est interdit de la devancer en se faufilant entre les véhicules. Ils n'empêcheront pas la file de progresser et s'abstiendront notamment de se placer devant les véhicules arrêtés.
 Les conducteurs de cyclomoteurs et de vélos-taxis électriques dont la largeur ne dépasse pas 1,00 m doivent se conformer aux prescriptions concernant les cyclistes. Ils doivent également respecter les limitations générales de vitesse et les vitesses maximales signalées.
@@ -884,10 +884,10 @@ Avant le départ, le conducteur s'assurera que la remorque ou la semi-remorque e
 Au besoin, le conducteur et ses aides doivent prendre les mesures de sécurité nécessaires; ils actionneront notamment le dispositif de direction de la remorque lorsqu'ils doivent s'engager dans un tournant étroit avec une remorque ne pouvant braquer facilement.
 …
 ## Art. 71 Pousser et remorquer, généralités
-Les conducteurs de véhicules automobiles et de cycles*, de même que leurs passagers, ne doivent remorquer, tirer ou pousser ni véhicule ni autre objet. Il leur est également interdit de tirer des skieurs, les luges de sport, etc., ainsi que de conduire des animaux. Les cyclistes adultes peuvent toutefois, en prenant les précautions nécessaires, conduire un chien en laisse.
+Les conducteurs de véhicules automobiles et de cycles, de même que leurs passagers, ne doivent remorquer, tirer ou pousser ni véhicule ni autre objet. Il leur est également interdit de tirer des skieurs, les luges de sport, etc., ainsi que de conduire des animaux. Les cyclistes adultes peuvent toutefois, en prenant les précautions nécessaires, conduire un chien en laisse.
 Les cantons peuvent autoriser le remorquage de bois ou d'autres marchandises semblables ainsi que le remorquage de skieurs dans les régions où se pratiquent les sports d'hiver.
 …
-* En ce qui concerne les cycles, voir également l'art. 46 al. 4 LCR.
+En ce qui concerne les cycles, voir également l'art. 46 al. 4 LCR.
 ## Art. 72 Remorquage de véhicules automobiles
 Les véhicules automobiles (à l'exclusion des motocycles) ne peuvent pas remorquer plus d'un autre véhicule automobile sans remorque, les motocycles plus d'un autre motocycle. Le remorquage de véhicules à pédales en état de fonctionner est interdit. L'autorité cantonale peut autoriser le remorquage de deux tracteurs ou de deux véhicules automobiles légers - à l'exclusion des motocycles.
 Le véhicule remorqué doit être conduit par un titulaire de permis si le dispositif d'attelage n'en assure pas la direction. Personne n'est autorisé à prendre place dans des véhicules automobiles qui reposent totalement ou partiellement sur un dispositif d'attelage monté sur roues.
@@ -1166,12 +1166,12 @@ L'autorisation peut être retirée en tout temps, notamment si des abus ont ét�
 (art. 52 LCR)
 ## Art. 94
 ## Art. 95 Autorisation
-Les demandes d'autorisation pour manifestations sportives doivent être adressées aux cantons intéressés au moins un mois avant le déroulement de la course. Seront joints à la demande le projet du règlement, un plan exact du parcours et un horaire, ainsi que les indications sur les mesures de sécurité prévues, l'organisation du service sanitaire et le nombre approximatif des participants.*
+Les demandes d'autorisation pour manifestations sportives doivent être adressées aux cantons intéressés au moins un mois avant le déroulement de la course. Seront joints à la demande le projet du règlement, un plan exact du parcours et un horaire, ainsi que les indications sur les mesures de sécurité prévues, l'organisation du service sanitaire et le nombre approximatif des participants.
 Les organisateurs n'ont aucun droit à l'autorisation. Celle-ci doit être refusée notamment lorsque la manifestation risquerait de causer un bruit excessif ou persistant qui serait incommodant. Elle sera également refusée si la manifestation doit se dérouler sur une piste dont l'exploitation normale, quoique non soumise à autorisation, va à l'encontre des buts visés par l'éducation routière et la lutte contre le bruit.
 Les rallyes-papier, les courses d'orientation, etc., ne seront autorisés que si le classement ne se fait pas sur la base du temps le plus court. Les épreuves de vitesse effectuées avec des véhicules à moteur, comme les courses de côtes, ne se dérouleront que sur des routes barrées à la circulation.
 Si le règlement de la course prévoit une vitesse moyenne, l'organisateur de la manifestation effectuera des contrôles secrets et les dépassements de la vitesse seront pris en considération lors du classement.
 L'OFROU peut édicter des instructions relatives à l'exécution de la présente ordonnance.
-* En ce qui concerne l'attestation d'assurance, voir les art. 30 et 31 de l'O du 20 nov. 1959 sur l'assurance des véhicules.
+En ce qui concerne l'attestation d'assurance, voir les art. 30 et 31 de l'O du 20 nov. 1959 sur l'assurance des véhicules.
 ## Chapitre 3 Disposition pénale
 (art. 103, al. 1, LCR)
 ## Art. 96

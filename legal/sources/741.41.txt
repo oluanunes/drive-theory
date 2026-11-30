@@ -5118,25 +5118,24 @@ Vitesse maximale de:
 ≤ 30 km/h
 -
 Centre du faisceau lumineux
-min. 32*
-min. 16*
-min. 8*
+min. 32
+min. 16
+min. 8
 -
 1,125 m à gauche ou à droite du centre
-min. 16*
-min. 8*
-min. 4*
+min. 16
+min. 8
+min. 4
 -
 2,25 m à gauche ou à droite du centre
-min. 4*
-min. 2*
-min. 1*
+min. 4
+min. 2
+min. 1
 -
 Maximum pour tous les feux de route ensemble
 480
 240
 240
-*
 Valeur pour une unité optique
 ## 42 Feux de croisement et de brouillard
 Pour les feux de croisement et de brouillard, l'éclairement en LUX (lx), mesuré à 25,00 m de distance, doit être dans les limites indiquées par le tableau ci-dessous. Il n'est pas nécessaire que les feux de brouillard atteignent les valeurs minimales.
@@ -5149,14 +5148,13 @@ Vitesse maximale de:
 > 30 km/h
 ≤ 30 km/h
 0,20 m au-dessous de la coupure dans l'axe vertical du projecteur et jusqu'à 2,25 m à gauche et à droite de cet axe (sur les feux de construction américaine sans coupelle, dans une espace de 2,25 m à droite et à gauche du milieu de la tache lumineuse)
-min. 2*
-min. 1*
-min. 0,75*
+min. 2
+min. 1
+min. 0,75
 Au-dessus d'une ligne horizontale située à gauche de l'axe du projecteur, à la hauteur du filament, et qui remonte de 15° à droite
-max. 1,2*
-max. 1,2*
-max. 1,2*
-*
+max. 1,2
+max. 1,2
+max. 1,2
 Valeur pour une unité optique
 ## 43 Feux de position, feux arrière, feux-stop, feux de gabarit, feux
 ## de stationnement et clignoteurs de direction
@@ -5167,7 +5165,7 @@ maximum
 Feux de position et feux de gabarit dirigés vers l'avant
 4
 60
-Feux arrière* et feux de gabarit dirigés vers l'arrière
+Feux arrière et feux de gabarit dirigés vers l'arrière
 4
 12
 Feux de stationnement
@@ -5179,7 +5177,7 @@ dirigés vers l'avant
 dirigés vers l'arrière
 2
 30
-Feux-stop*
+Feux-stop
 Motocycles, quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur et leur remorque
 40
 100
@@ -5254,13 +5252,12 @@ dirigés vers l'arrière
 selon le schéma IV
 0,3
 200
-*
 Si des feux arrière et des feux-stop de même couleur sont réunis dans le même dispositif, l'intensité lumineuse doit être 5 fois plus grande pour le feu-stop que pour le feu arrière.
 ## 44 Catadioptres
 L'intensité lumineuse réfléchie par les catadioptres rouges doit atteindre les valeurs minimales indiquées dans le tableau ci-après. Les valeurs sont exprimées en millicandela par LUX (mcd/lx):
 Genre du catadioptre
-Angle d'observation*
-Intensité de la lumière réfléchie en mcd/lux pour un angle d'éclairage** de:
+Angle d'observation
+Intensité de la lumière réfléchie en mcd/lux pour un angle d'éclairage de:
 vertical horizontal
 0°
 0°
@@ -5286,9 +5283,7 @@ Autres catadioptres
 2,8
 100
 2,5
-*
 Angle d'observation = angle entre le faisceau lumineux incident et la direction d'observation.
-**
 Angle d'éclairage = angle entre le faisceau lumineux incident et la direction de l'axe du catadioptre.
 441
 L'intensité lumineuse réfléchie des catadioptres orange doit atteindre des valeurs au moins 2,5 fois supérieures à celles des catadioptres rouges.
